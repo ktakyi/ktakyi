@@ -1,228 +1,127 @@
 
 # Hi, I'm Kwaku Takyi 👋
 
-**CompTIA Security+ | Systems & Cybersecurity | Georgia Gwinnett College '27**
+**CompTIA Security+ | Systems & Cybersecurity | GGC '27**
 
-Information Technology senior specializing in Systems & Cybersecurity, with hands-on experience through technical projects and labs in security monitoring, threat detection, network security, Linux systems, secure infrastructure design, and Python automation.
+I'm an IT senior at Georgia Gwinnett College who enjoys figuring out how technology works, how systems communicate, and how to keep them secure.
 
-Focused on building a career in cybersecurity, cloud infrastructure, and secure IT operations.
+I spend my time exploring cybersecurity, experimenting with Linux, and building projects that turn what I learn into something practical. I'm particularly interested in threat detection, cloud security, and the intersection of AI and cybersecurity.
 
+Always curious, always learning, and always looking for something new to build.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ktakyi)
+[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=githubpages&logoColor=white)](https://ktakyi.github.io)
 ![Security+](https://img.shields.io/badge/CompTIA-Security%2B-E31837?style=for-the-badge)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-0D1117?style=for-the-badge)
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
-- 🎓 Pursuing a B.S. in Information Technology – Systems & Cybersecurity
+- 🎓 B.S. in Information Technology – Systems & Cybersecurity
 - 🏫 Georgia Gwinnett College
-- 📅 Expected graduation: Spring 2027
-- 🛡️ CompTIA Security+ certified since November 2026
-- 📍 Based in the Atlanta metropolitan area
-- 🔐 Interested in security operations, threat detection, cloud security, networking, and IT infrastructure
-- 💻 Developing practical skills through cybersecurity labs and technical projects
-- 🎯 Open to cybersecurity internships, entry-level positions, and 2027 new graduate opportunities
+- 📅 Expected graduation: May 2027
+- 📍 Atlanta, Georgia
+- 🔐 Interested in security operations, threat detection, cloud security, and IT infrastructure
+- 🎯 Open to internships, entry-level roles, and 2027 graduate opportunities
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
 ### 🛡️ AI-Powered Intrusion Detection System
 
-Developed an AI-assisted security monitoring system in Kali Linux that integrates OpenCanary, Python automation, IP geolocation, and a locally running AI model.
+AI-assisted security monitoring system featuring automated log analysis, IP geolocation, suspicious activity detection, and incident response recommendations.
 
-The system monitors security logs, identifies suspicious activity, enriches source IP addresses, and generates incident assessments with recommended response actions.
+`Python` `Kali Linux` `OpenCanary` `Ollama` `REST APIs`
 
-**Key capabilities:**
-
-- Automated security log monitoring
-- Suspicious activity detection
-- JSON log parsing and processing
-- IP geolocation enrichment through REST APIs
-- AI-assisted incident analysis and response recommendations
-
-**Technologies:** Python, Kali Linux, OpenCanary, Ollama, JSON, Watchdog, REST APIs
-
-[![Repository](https://img.shields.io/badge/View-Repository-181717?style=for-the-badge&logo=github)](https://github.com/ktakyi/ai-intrusion-detection)
-
----
+[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ktakyi/ai-intrusion-detection)
 
 ### 🎣 CyberGuard — Phishing Detection & Awareness Platform
 
-Collaborated within a four-member development team to create a web-based phishing detection and awareness platform designed to help users identify suspicious URLs and messages.
+Collaborative web application featuring weighted risk scoring, phishing detection, batch URL scanning, administrative authentication, and security awareness tools.
 
-**Key capabilities:**
+`PHP` `JavaScript` `MySQL` `HTML` `CSS`
 
-- Explainable, weighted rule-based risk scoring
-- URL and message analysis
-- Batch scanning of up to 20 URLs
-- Administrative authentication and reporting
-- Security awareness and education
-- Average user satisfaction rating of 4.1/5 across 10 survey respondents
+[![Live Demo](https://img.shields.io/badge/Launch_Live_Demo-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://phishingscamproject2.42web.io/index.html)
 
-Contributed to frontend development, risk-scoring functionality, and administrative authentication.
+### 🏢 Takyi-Sec Solutions — Enterprise Security Architecture
 
-**Technologies:** PHP, JavaScript, HTML, CSS, MySQL, Web Application Security
+Enterprise network security design spanning two sites, three security zones, and five subnets. Includes verified network connectivity, risk assessments, and proposed security controls aligned with NIST guidance and CIS Controls v8.
 
-[![Live Demo](https://img.shields.io/badge/Launch-Live_Demo-2EA44F?style=for-the-badge)](https://phishingscamproject2.42web.io/index.html)
+`Cisco Packet Tracer` `TCP/IP` `NIST` `CIS Controls`
 
----
+[![Project Showcase](https://img.shields.io/badge/View_Project-0078D4?style=for-the-badge&logo=githubpages&logoColor=white)](https://ktakyi.github.io/#projects)
 
-### 🏢 Takyi-Sec Solutions — Enterprise Network Security Architecture
+### Additional Projects
 
-Designed an enterprise network security architecture for a fictional research organization, Atlanta DNA Research, as part of an Operating Systems Security academic project.
-
-**Project highlights:**
-
-- Designed a network topology spanning two sites, three security zones, and five subnets
-- Verified IP addressing, DHCP leasing, and local network connectivity using Cisco Packet Tracer
-- Evaluated security risks across the seven OSI layers and seven domains of IT infrastructure
-- Applied NIST guidance and CIS Controls v8 to security planning
-- Proposed firewall policies, IPsec VPN connectivity, Active Directory, SIEM, and backup and recovery controls
-
-The project distinguishes verified network simulation functionality from proposed enterprise security controls.
-
-**Technologies:** Cisco Packet Tracer, TCP/IP, DHCP, Network Segmentation, NIST, CIS Controls v8
-
-[![Portfolio](https://img.shields.io/badge/View-Project_Showcase-0078D4?style=for-the-badge)](https://ktakyi.github.io/#projects)
+| Project | Focus |
+|---|---|
+| 🔍 Wazuh Threat Detection Lab | SIEM, endpoint monitoring, and log analysis |
+| 📡 Wireshark Traffic Investigation | TCP, DNS, ICMP, and packet analysis |
+| 🗄️ Database Management System | PHP, MySQL, relational databases, and CRUD operations |
 
 ---
 
-### 🔍 Wazuh Threat Detection Lab
-
-A security monitoring lab focused on endpoint activity, centralized log analysis, security alert review, and threat visibility using the Wazuh security platform.
-
-**Technologies:** Wazuh, SIEM, Linux, Log Analysis, Endpoint Monitoring
-
----
-
-### 📡 Wireshark Traffic Investigation
-
-Conducted network traffic analysis to examine TCP, DNS, and ICMP communications, identify network behavior, troubleshoot connectivity, and evaluate security implications.
-
-**Technologies:** Wireshark, TCP/IP, DNS, ICMP, Packet Analysis
-
----
-
-### 🗄️ Database Management System Web Interface
-
-Designed a relational database schema and developed a PHP/MySQL web interface supporting create, read, update, and delete (CRUD) operations through SQL integration.
-
-**Technologies:** PHP, MySQL, SQL, HTML, Relational Databases
-
----
-
-## Technical Skills
-
-### Cybersecurity
-
-- Security monitoring and alert triage
-- Intrusion detection
-- Threat detection and log analysis
-- SIEM fundamentals
-- Incident response fundamentals
-- Phishing detection
-- Identity and access control
-- Security risk assessment
-- Defense in depth
-- Web application security
-
-### Networking
-
-- TCP/IP
-- DNS and DHCP
-- LAN/WAN fundamentals
-- Network segmentation
-- IP addressing and subnetting
-- Packet analysis
-- Network troubleshooting
-- Cisco Packet Tracer
+## 🛠️ Technical Skills
 
 ### Programming & Automation
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-- Object-oriented programming
-- Python automation
-- REST API integration
-- JSON processing
-- Relational database design
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ### Systems & Security Tools
 
-- Kali Linux
-- Windows
-- OpenCanary
-- Wazuh
-- Wireshark
-- Ollama
-- Cisco Packet Tracer
-- Git and GitHub
-- MySQL Workbench
-- IntelliJ IDEA
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Wazuh](https://img.shields.io/badge/Wazuh-3585F9?style=for-the-badge)
+![OpenCanary](https://img.shields.io/badge/OpenCanary-F4B400?style=for-the-badge&logoColor=black)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Cisco](https://img.shields.io/badge/Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-### Security Frameworks & Concepts
+### Core Competencies
 
-- NIST security guidance
-- CIS Controls v8
-- CIA triad
-- Least privilege
-- Defense in depth
-- Network security architecture
-- Business continuity and disaster recovery fundamentals
+- Security monitoring, SIEM, and incident response fundamentals
+- Network security, TCP/IP, DNS, DHCP, and troubleshooting
+- Identity and access management fundamentals
+- Risk assessment, NIST guidance, and CIS Controls v8
+- Python automation, REST APIs, and database management
 
 ---
 
-## Certifications
+## 📜 Certifications
 
-| Certification | Issuer |
-|---|---|
-| **CompTIA Security+ (SY0-701)** | **CompTIA — November 2026** |
-| IT Specialist – Networking | Certiport |
-| IT Specialist – Network Security | Certiport |
-| Network Pro | TestOut |
-| IT Fundamentals Pro | TestOut |
-| Microsoft Office Specialist – Word | Microsoft / Certiport |
+- CompTIA Security+ (SY0-701)
+- Certiport IT Specialist – Networking
+- Certiport IT Specialist – Network Security
+- TestOut Network Pro
+- TestOut IT Fundamentals Pro
+- Microsoft Office Specialist – Word
 
 ---
 
-## Currently Developing
+## 🌱 Currently Exploring
 
-- Cloud-based security monitoring and automation
-- AWS and Microsoft Azure fundamentals
-- Security operations and incident investigation skills
-- AI-assisted cybersecurity solutions
-- Technical project documentation and portfolio development
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge)
+![AI Security](https://img.shields.io/badge/AI_Security-6C47FF?style=for-the-badge)
+![Cloud Security](https://img.shields.io/badge/Cloud_Security-0891B2?style=for-the-badge)
 
----
-
-## Career Interests
-
-- Security Operations Center (SOC)
-- Cybersecurity Analysis
-- Threat Detection and Incident Response
-- Cloud Security
-- Identity and Access Management (IAM)
-- Governance, Risk, and Compliance (GRC)
-- IT Infrastructure and Systems Administration
+Cloud security, AI-assisted threat detection, security automation, and incident investigation.
 
 ---
 
-## Connect With Me
+## 🤝 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ktakyi)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio_Website-0D1117?style=for-the-badge&logo=githubpages&logoColor=white)](https://ktakyi.github.io)
-
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:takyi236@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ktakyi)
+[![Portfolio](https://img.shields.io/badge/Explore_My_Portfolio-181717?style=for-the-badge&logo=githubpages&logoColor=white)](https://ktakyi.github.io)
 
 ---
 
